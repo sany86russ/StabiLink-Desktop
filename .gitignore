@@ -29,6 +29,8 @@
 !assets/diagnostics.png
 !assets/utilities.png
 !assets/settings.png
+!assets/lingolink.png
+!assets/lingolink-chat.png
 !assets/auth-device-type.png
 !assets/auth-device-code.png
 !assets/auth-qr-scanner.png
@@ -62,6 +64,7 @@
 !docs/KARING.md
 !docs/SUB_URL.md
 !docs/INSTALL.md
+!docs/LINGOLINK.md
 !docs/MODES.md
 !docs/PRIVACY_AND_LOGS.md
 !docs/RELEASE_PROCESS.md

@@ -29,9 +29,9 @@
 
 ## Загрузка
 
-1. **[Скачать готовый ZIP v4.5.0](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.5.0/StabiLink-Desktop-v4.5.0-win-x64.zip)**. Это прямая загрузка приложения для Windows 10/11 x64.
-2. Если предпочитаете [страницу релиза](https://github.com/sany86russ/StabiLink-Desktop/releases/tag/v4.5.0), раскройте **Assets** и нажмите **StabiLink-Desktop-v4.5.0-win-x64.zip**. Автоматические архивы **Source code (zip)** и **Source code (tar.gz)** содержат документацию и не являются приложением.
-3. [Скачайте файл `.sha256`](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.5.0/StabiLink-Desktop-v4.5.0-win-x64.zip.sha256) либо скопируйте хеш из описания этого же Release.
+1. **[Скачать готовый ZIP v4.6.0](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip)**. Это прямая загрузка приложения для Windows 10/11 x64.
+2. Если предпочитаете [страницу релиза](https://github.com/sany86russ/StabiLink-Desktop/releases/tag/v4.6.0), раскройте **Assets** и нажмите **StabiLink-Desktop-v4.6.0-win-x64.zip**. Автоматические архивы **Source code (zip)** и **Source code (tar.gz)** содержат документацию и не являются приложением.
+3. [Скачайте файл `.sha256`](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip.sha256) либо скопируйте хеш из описания этого же Release.
 4. Не скачивайте отдельные DLL/EXE из сообщений, файлообменников и неофициальных зеркал.
 
 ## Проверка SHA-256
@@ -39,10 +39,10 @@
 Откройте PowerShell в папке загрузок:
 
 ```powershell
-Get-FileHash .\StabiLink-Desktop-v4.5.0-win-x64.zip -Algorithm SHA256
+Get-FileHash .\StabiLink-Desktop-v4.6.0-win-x64.zip -Algorithm SHA256
 ```
 
-Значение должно полностью совпасть с опубликованным. При несовпадении удалите архив и скачайте его заново.
+Для **StabiLink-Desktop-v4.6.0-win-x64.zip** значение должно полностью совпасть с `bd4eb88badde6c94033e04afb6e68627f8a0ec3e1c4041592f0859008ea64ce3`. При несовпадении удалите архив и скачайте его заново.
 
 ## Распаковка и запуск
 
@@ -72,6 +72,8 @@ Get-FileHash .\StabiLink-Desktop-v4.5.0-win-x64.zip -Algorithm SHA256
 
 Если открылось компактное окно, нажмите **«Расширенный режим»**. Для игры откройте **«Стратегии → Для игр»**, выберите игру и профиль, нажмите **«Применить»**. Для WARDOGS начните с **Phantom (WARDOGS)**. Включите Оптимизатор большой кнопкой и затем запускайте игру. Все игровые профили доступны бесплатно, SecureLink для них не обязателен. Для Discord/YouTube начните с обычного Phantom или автоподбора общих стратегий. [Каталог игр](../README.md#games).
 
+Чтобы найти настройку, нажмите **Ctrl+K** в расширенном режиме. Для перевода с экрана в PRO откройте [«Утилиты → LingoLink»](LINGOLINK.md).
+
 В **«Быстрой настройке»** перечислены рекомендованные параметры. Для большинства игровых профилей подходит Game Filter в режиме **TCP + UDP** со стандартными портами. Выбранный запуск в трее действует со следующего запуска. TurboDNS и WARP можно включить через **«Подключение»**. WARP подключается при запуске приложения, если вы включили эту опцию в **«Настройки → Автозапуск»**.
 
 ## Удаление
@@ -89,19 +91,19 @@ Get-FileHash .\StabiLink-Desktop-v4.5.0-win-x64.zip -Algorithm SHA256
 
 При ручном обновлении на этом же компьютере:
 
-1. [Скачайте официальный ZIP](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.5.0/StabiLink-Desktop-v4.5.0-win-x64.zip) и сверьте SHA-256.
+1. [Скачайте официальный ZIP](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip) и сверьте SHA-256.
 2. Полностью завершите старую версию: значок StabiLink в трее рядом с часами Windows → **«Выход»**. Значок может быть скрыт под стрелкой вверх. **Крестик окна сворачивает его в трей и не завершает приложение.**
 3. Сохраните копию старой папки. В ней особенно важны ваш **`local.json`** и каталог **`logs`**. Не удаляйте её до проверки новой версии.
 4. Распакуйте новый ZIP в **отдельную постоянную папку**. Не заменяйте работающий EXE и не запускайте две копии одновременно.
 5. **До первого запуска** перенесите свой сохранённый **`local.json`** из старой папки в новую вместо пустого файла из архива. Это перенос ваших настроек на том же ПК. В файле могут быть данные аккаунта: не публикуйте его и не передавайте другим людям.
 6. Не переносите старые EXE, DLL, `bin` и `lists` поверх новой поставки. Старые журналы оставьте в резервной копии.
-7. Запустите новую версию, проверьте **4.5.0** в разделе **«О программе»**, настройки и нужное подключение. После смены папки проверьте автозапуск; при необходимости выключите и включите его заново в настройках новой версии.
+7. Запустите новую версию, проверьте **4.6.0** в разделе **«О программе»**, настройки и нужное подключение. После смены папки проверьте автозапуск; при необходимости выключите и включите его заново в настройках новой версии.
 
 Если новая версия не запускается, сохранённая папка остаётся для восстановления. Не держите одновременно запущенными старую и новую копии. [Помощь с обновлением](../SUPPORT.md).
 
 ## English quick install
 
-1. [Download the Windows v4.5.0 ZIP](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.5.0/StabiLink-Desktop-v4.5.0-win-x64.zip) and [SHA-256 file](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.5.0/StabiLink-Desktop-v4.5.0-win-x64.zip.sha256). On the [release page](https://github.com/sany86russ/StabiLink-Desktop/releases/tag/v4.5.0), use **Assets → StabiLink-Desktop-v4.5.0-win-x64.zip**, not **Source code**.
+1. [Download the Windows v4.6.0 ZIP](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip) and [SHA-256 file](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip.sha256). On the [release page](https://github.com/sany86russ/StabiLink-Desktop/releases/tag/v4.6.0), use **Assets → StabiLink-Desktop-v4.6.0-win-x64.zip**, not **Source code**.
 2. In File Explorer use **Extract All…**, then open the extracted folder. Run **StabiLink.Desktop.exe** (shown as **StabiLink.Desktop**, type **Application**, if extensions are hidden). Keep the `bin` and `lists` folders beside it. The .NET runtime is included.
 3. Approve the Windows administrator prompt. Read the terms, select the consent checkbox if you agree and click **«Продолжить» (Continue)**.
 4. Open **«Email код» → enter email → «Получить код» → enter the six email digits → «Проверить код»**. A free account can be created here without a payment card or Telegram. Existing PRO users must use the same linked email/account.

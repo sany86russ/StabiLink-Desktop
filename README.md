@@ -1,24 +1,24 @@
 <div align="center">
 
-# StabiLink Desktop — подключение к играм, Discord и YouTube на Windows
+# StabiLink Desktop для Windows
 
-**Aion 2 (GLOBAL) · WARDOGS · Mistfall Hunter · PEAK · R.E.P.O. · Fallout 76 · Rainbow Six Siege · Dead by Daylight · Marvel Rivals · THE FINALS**
+**Игровые профили · Discord и YouTube · Перевод с экрана · Подготовка ПК**
 
 [![Последний релиз](https://img.shields.io/github/v/release/sany86russ/StabiLink-Desktop?label=релиз&color=16c7d9)](https://github.com/sany86russ/StabiLink-Desktop/releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-1d91d0)](#requirements)
 [![Лицензия](https://img.shields.io/badge/StabiLink-проприетарная-8b5cf6)](LICENSE.md)
 
-[**Скачать ZIP v4.5.0**](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.5.0/StabiLink-Desktop-v4.5.0-win-x64.zip) · [**Что нового**](CHANGELOG.md#v450) · [**Установка и первый запуск**](docs/FIRST_START.md) · [English](#english) · [Сайт](https://stabilink.ru) · [Личный кабинет](https://apps.stabilink.ru)
+[**Скачать ZIP v4.6.0**](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip) · [**Что нового**](CHANGELOG.md#v460) · [**Установка и первый запуск**](docs/FIRST_START.md) · [English](#english) · [Сайт](https://stabilink.ru) · [Личный кабинет](https://apps.stabilink.ru)
 
 Windows 10/11 x64 · Распакуйте весь ZIP · Запустите `StabiLink.Desktop.exe`
 
-![StabiLink Desktop 4.5.0 — WARP от Cloudflare, новый трей и окна приложения](assets/stabilink-v3.png)
+<img src="assets/stabilink-v3.png" width="650" alt="StabiLink Desktop 4.6.0 — два режима окна, ускоренный движок, автоподбор и перевод в играх">
 
 </div>
 
-**Игра не подключается к серверу, не пускает в лобби или теряет соединение с матчем?** StabiLink.Desktop объединяет бесплатный Оптимизатор трафика с готовыми игровыми профилями, настройками для Discord и YouTube, диагностикой и обновлениями. В v4.5.0 доступны **39 встроенных стратегий: 8 общих и 31 игровая для 10 игр**. Выберите игру, примените профиль и проверьте подключение.
+**Игра не подключается к серверу, не пускает в лобби или теряет соединение с матчем?** StabiLink.Desktop объединяет бесплатный Оптимизатор трафика с готовыми игровыми профилями, настройками для Discord и YouTube, диагностикой и обновлениями. В v4.6.0 доступны **50 встроенных стратегий — 8 общих и 42 игровые для 11 игр**. Выберите игру, примените профиль и проверьте подключение.
 
-Для PRO также доступны **SecureLink VPN**, маршрутизация выбранных игр и приложений, **Performance Hub** для подготовки ПК и персональная **Sub URL** для телефона. **TurboDNS** и **WARP от Cloudflare** доступны FREE и PRO.
+**В PRO** можно читать диалоги и отвечать команде с [LingoLink](#lingolink), направлять выбранные игры через SecureLink VPN и готовить ПК к игре с Performance Hub. **TurboDNS** и **WARP от Cloudflare** доступны и в FREE.
 
 > Официальная публичная витрина StabiLink: готовые Windows-сборки, руководства и обратная связь. Исходный код приложения здесь не публикуется. Скачивайте ZIP из [Releases](https://github.com/sany86russ/StabiLink-Desktop/releases/latest); архивы GitHub «Source code» содержат документацию и не являются установщиком.
 
@@ -28,44 +28,62 @@ Windows 10/11 x64 · Распакуйте весь ZIP · Запустите `St
 | Ваша задача | Куда перейти |
 |---|---|
 | Скачать, установить, войти | [Быстрый старт](#start) · [Установка](docs/INSTALL.md) · [Авторизация](docs/FIRST_START.md) |
-| Исправить подключение к игре | [Каталог 10 игр](#games) · [Aion 2 (GLOBAL)](#aion-2-global) · [WARDOGS](#wardogs) · [Mistfall Hunter](#mistfall-hunter) · [Порядок проверки](#game-steps) |
+| Исправить подключение к игре | [Каталог 11 игр](#games) · [Aion 2 (GLOBAL)](#aion-2-global) · [WARDOGS](#wardogs) · [Mistfall Hunter](#mistfall-hunter) · [Порядок проверки](#game-steps) |
 | Подключить Discord или YouTube | [Общие стратегии](#strategies) · [Ответы о сервисах](#faq) |
+| Перевести задание, диалог или чат | [LingoLink для PRO](docs/LINGOLINK.md) · [Попробовать в браузере](https://stabilink.ru/#lingolink) |
 | Выбрать VPN, DNS и совместный режим | [Модули](#modules) · [Совместимость и диагностика](docs/MODES.md) |
 | Подготовить ПК к игре | [Performance Hub](#performance) · [Утилиты](docs/CONTROL_CENTER.md#утилиты) |
 | Подключить Android или iPhone | [Karing со скриншотами](docs/KARING.md) · [Sub URL](docs/SUB_URL.md) |
 | Найти инструкцию или сообщить о сбое | [Все руководства](#docs) · [FAQ](docs/FAQ.md) · [Поддержка](SUPPORT.md) · [Создать Issue](https://github.com/sany86russ/StabiLink-Desktop/issues/new/choose) |
 
 <a id="new"></a>
-## Что нового в v4.5.0
+## Что нового в 4.6.0
 
-- **WARP от Cloudflare** доступен Free и Pro в «Подключении», на «Обзоре», в компактном окне и трее. StabiLink зарегистрирует устройство после согласия с условиями Cloudflare. Автоподключение можно включить в «Настройки → Автозапуск».
-- **Подключение и трей.** SecureLink, TurboDNS и WARP имеют отдельные карточки. В трее рядом с названиями отображаются текущие состояния режимов и Оптимизатора трафика.
-- **Диагностика WARP.** Видны этапы подключения и результат проверки Cloudflare. В инструментах восстановления можно сбросить профиль WARP.
-- **Оптимизатор и обновления.** В релиз вошли движок x17 и изменения 4.4.1, включая улучшения обработки трафика, проверки DNS и отката обновлений.
+- **Быстрее в игре.** Обновили движок Оптимизатора и снизили нагрузку на процессор. Список стратегий быстрее реагирует на выбор, история сеансов использует меньше памяти.
+- **Два вида окна.** В компактном режиме видны время сеанса и отклик SecureLink. В расширенном нажмите **Ctrl+K**, чтобы найти нужную настройку. У колокольчика видны новые сообщения аккаунта.
+- **Подбор для вашей сети.** «Проверить и подобрать» проверяет Discord и YouTube. Если связь в порядке, Оптимизатор продолжает работать без перезапуска. Удачный вариант можно сохранить, предыдущий — вернуть.
+- **Игра через VPN.** Найдите игру в библиотеке SecureLink. После обновления игры нажмите «Проверить файлы» и при необходимости переподключитесь.
+- **Восстановление.** «Найти причину» подскажет следующий шаг. Можно проверить один браузер или открыть доступ к отдельному сайту.
 
-[Полный ChangeLog и загрузка →](CHANGELOG.md#v450)
+[Все изменения](CHANGELOG.md#v460) · [Скачать для Windows x64](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip)
+
+<a id="lingolink"></a>
+## LingoLink · Перевод поверх игры в PRO
+
+| Задача | Клавиши по умолчанию | Что увидите |
+|---|---|---|
+| Понять задание | **Alt+Ё** | Обведите текст. Перевод появится поверх игры. |
+| Следить за диалогом | **Ctrl+Alt+S** | Один раз выберите область титров. Перевод обновляется вместе с репликами. |
+| Ответить команде | **Ctrl+Alt+C** | Читайте сообщения на своём языке и копируйте переведённый ответ в игру. |
+
+[<img src="assets/lingolink-chat.png" width="360" alt="LingoLink в режиме чата с примером переписки">](docs/LINGOLINK.md)
+
+Откройте **«Утилиты → LingoLink»**, чтобы изменить сочетания клавиш, шрифт и фон или посмотреть остаток на месяц. Снимки остаются на ПК. Для онлайн-перевода распознанный текст и черновики ответов передаются в OpenAI. Память переводов можно очистить или отключить.
+
+[Как пользоваться LingoLink](docs/LINGOLINK.md) · [Попробовать три режима на примерах](https://stabilink.ru/#lingolink)
 
 ![Каталог игровых стратегий StabiLink Desktop: поиск, категории и выбор игры](assets/strategies.png)
 
-На снимках интерфейса использованы демонстрационные данные. В каталоге 39 стратегий для 10 игр и общих сервисов.
+На снимках показан интерфейс с демонстрационными данными. В каталоге 50 стратегий — 8 общих и 42 игровых.
 
 <a id="games"></a>
 ## Игры в StabiLink Desktop: готовые профили подключения
 
-**Все игровые профили (31) доступны бесплатно.** Подписка PRO для выбора стратегии не нужна. Профиль предназначен для проверки сетевого пути, когда фильтрация трафика мешает входу или соединению. Симптом в таблице помогает выбрать сценарий проверки и сам по себе не устанавливает причину сбоя.
+**Все игровые профили (42) доступны бесплатно.** Подписка PRO для выбора стратегии не нужна. Профиль предназначен для проверки сетевого пути, когда фильтрация трафика мешает входу или соединению. Симптом в таблице помогает выбрать сценарий проверки и сам по себе не устанавливает причину сбоя.
 
-| Игра | Когда попробовать | Профили в v4.5.0 |
+| Игра | Когда попробовать | Профили в v4.6.0 |
 |---|---|---|
-| [**Aion 2 (GLOBAL)**](#aion-2-global) | Не проходит авторизация, таймаут входа, лаунчер или игра не подключается к серверу | Phantom (Aion 2), Phoenix (Aion 2), Phantom (Aion 2 ALT) |
-| [**WARDOGS / Wardogs**](#wardogs) | Ошибка входа, не подключается к матчу, возврат в меню или потеря соединения | Phantom (WARDOGS), Phantom (WARDOGS ALT), Phoenix (WARDOGS), Phoenix (WARDOGS ALT) |
-| [**Mistfall Hunter**](#mistfall-hunter) | Сервер недоступен, таймаут входа, разрыв подключения к игре | Phantom (MH), Phoenix (MH), Phantom (MH ALT) |
-| [**PEAK**](#coop) | Не получается подключиться к друзьям или теряется связь при входе в лобби | Phantom (PEAK), Phoenix (PEAK), Phantom (PEAK ALT) |
-| [**R.E.P.O. / REPO**](#coop) | Ошибка создания комнаты, входа к друзьям или соединения голосового чата | Phantom (R.E.P.O.), Phoenix (R.E.P.O.), Phantom (R.E.P.O. ALT) |
-| [**Fallout 76**](#fallout-76) | Потеря связи с сервером при подключении к игровому миру | Phantom (Fallout 76), Phoenix (Fallout 76), Phantom (Fallout 76 ALT) |
-| [**Rainbow Six Siege / R6 Siege**](#rainbow-six-siege) | Ошибка соединения **2-0x0000C015** при входе в матч | Phantom (Rainbow Six Siege), Phoenix (Rainbow Six Siege), Phantom (Rainbow Six Siege ALT) |
-| [**Dead by Daylight / DBD**](#dead-by-daylight) | Ошибка подключения к сервисам игры, не удаётся войти | Phantom (Dead by Daylight), Phoenix (Dead by Daylight), Phantom (Dead by Daylight ALT) |
-| [**Marvel Rivals**](#marvel-rivals) | Загрузка матча зависает на **0%**, не устанавливается соединение | Phantom (Marvel Rivals), Phoenix (Marvel Rivals), Phantom (Marvel Rivals ALT) |
-| [**THE FINALS**](#the-finals) | Ошибка **TFGE0001**, проблема связи с сервисом проверки игры | Phantom (THE FINALS), Phoenix (THE FINALS), Phantom (THE FINALS ALT) |
+| [**Aion 2 (GLOBAL)**](#aion-2-global) | Не проходит авторизация, таймаут входа, лаунчер или игра не подключается к серверу | Phantom (Aion 2), Phoenix (Aion 2), Phantom (Aion 2 ALT), Argon (Aion 2) |
+| [**WARDOGS / Wardogs**](#wardogs) | Ошибка входа, не подключается к матчу, возврат в меню или потеря соединения | Phantom (WARDOGS), Phantom (WARDOGS ALT), Phoenix (WARDOGS), Phoenix (WARDOGS ALT), Argon (WARDOGS) |
+| [**Mistfall Hunter**](#mistfall-hunter) | Сервер недоступен, таймаут входа, разрыв подключения к игре | Phantom (MH), Phoenix (MH), Phantom (MH ALT), Argon (Mistfall Hunter) |
+| [**PEAK**](#coop) | Не получается подключиться к друзьям или теряется связь при входе в лобби | Phantom (PEAK), Phoenix (PEAK), Phantom (PEAK ALT), Argon (PEAK) |
+| [**R.E.P.O. / REPO**](#coop) | Ошибка создания комнаты, входа к друзьям или соединения голосового чата | Phantom (R.E.P.O.), Phoenix (R.E.P.O.), Phantom (R.E.P.O. ALT), Argon (R.E.P.O.) |
+| [**Fallout 76**](#fallout-76) | Потеря связи с сервером при подключении к игровому миру | Phantom (Fallout 76), Phoenix (Fallout 76), Phantom (Fallout 76 ALT), Argon (Fallout 76) |
+| [**Rainbow Six Siege / R6 Siege**](#rainbow-six-siege) | Ошибка соединения **2-0x0000C015** при входе в матч | Phantom (Rainbow Six Siege), Phoenix (Rainbow Six Siege), Phantom (Rainbow Six Siege ALT), Argon (Rainbow Six Siege) |
+| [**Dead by Daylight / DBD**](#dead-by-daylight) | Ошибка подключения к сервисам игры, не удаётся войти | Phantom (Dead by Daylight), Phoenix (Dead by Daylight), Phantom (Dead by Daylight ALT), Argon (Dead by Daylight) |
+| [**Marvel Rivals**](#marvel-rivals) | Загрузка матча зависает на **0%**, не устанавливается соединение | Phantom (Marvel Rivals), Phoenix (Marvel Rivals), Phantom (Marvel Rivals ALT), Argon (Marvel Rivals) |
+| [**THE FINALS**](#the-finals) | Ошибка **TFGE0001**, проблема связи с сервисом проверки игры | Phantom (THE FINALS), Phoenix (THE FINALS), Phantom (THE FINALS ALT), Argon (THE FINALS) |
+| [**Goose Goose Duck**](#goose-goose-duck) | Не удаётся войти в лобби или подключиться к голосовой связи | Argon (Goose Goose Duck) |
 
 <a id="aion-2-global"></a>
 ### Aion 2 (GLOBAL): ошибка авторизации, входа или подключения
@@ -79,7 +97,7 @@ Windows 10/11 x64 · Распакуйте весь ZIP · Запустите `St
 <a id="wardogs"></a>
 ### WARDOGS: не подключается к матчу, ошибка входа или разрыв соединения
 
-Если WARDOGS уже работает с обычным **Phantom**, можно остаться на нём. При проблемах с входом или матчем откройте **«Стратегии → Для игр → WARDOGS»**. Начните с **Phantom (WARDOGS)**, затем по одному сравните **Phantom (WARDOGS ALT)**, **Phoenix (WARDOGS)** и **Phoenix (WARDOGS ALT)**. Применяйте вариант до запуска игры и проверяйте вход и реальный матч.
+Если WARDOGS уже работает с обычным **Phantom** или **Argon**, можно остаться на нём. При проблемах с входом или матчем откройте **«Стратегии → Для игр → WARDOGS»**. Начните с **Phantom (WARDOGS)**, затем по одному сравните **Phantom (WARDOGS ALT)**, **Phoenix (WARDOGS)** и **Phoenix (WARDOGS ALT)**. Применяйте вариант до запуска игры и проверяйте вход и реальный матч. Ещё один вариант для сравнения — **Argon (WARDOGS)**.
 
 Профили дают разные способы подключения веб-сервисов и авторизации с отдельными игровыми правилами. Если Wardogs возвращает в меню, сопоставьте точное время сбоя с журналом StabiLink. Очередь, обслуживание или недоступность серверов WARDOGS требуют отдельной проверки.
 
@@ -94,7 +112,7 @@ Windows 10/11 x64 · Распакуйте весь ZIP · Запустите `St
 <a id="mistfall-hunter"></a>
 ### Mistfall Hunter: сервер недоступен, таймаут или потеря соединения
 
-Откройте **«Стратегии → Для игр → Mistfall Hunter»** и начните с **Phantom (MH)**. Для сравнения доступны **Phoenix (MH)** и **Phantom (MH ALT)**. Поиск по `Mistfall Hunter` находит все три варианта, несмотря на сокращение MH в карточках.
+Откройте **«Стратегии → Для игр → Mistfall Hunter»** и начните с **Phantom (MH)**. По полному названию игры вы также найдёте **Phoenix (MH)**, **Phantom (MH ALT)** и **Argon (Mistfall Hunter)**.
 
 При сообщении «Текущий сервер недоступен», возврате в меню или разрыве связи проверяйте варианты по одному. **UE/Fatal Error, видеодрайвер и ошибки античита** относятся к другим причинам: профиль соединения не исправляет любой вылет Mistfall Hunter.
 
@@ -116,7 +134,7 @@ Windows 10/11 x64 · Распакуйте весь ZIP · Запустите `St
 <a id="dead-by-daylight"></a>
 ### Dead by Daylight: ошибка подключения к сервисам игры
 
-В разделе **Dead by Daylight** доступны Phantom, Phoenix и Phantom ALT. Проверьте вход в DBD и подключение к лобби после применения профиля. При массовом сбое сервисов игры смена локальной стратегии может не помочь.
+В разделе **Dead by Daylight** доступны Phantom, Phoenix, Phantom ALT и Argon. Проверьте вход в DBD и подключение к лобби после применения профиля. При массовом сбое сервисов игры смена локальной стратегии может не помочь.
 
 <a id="marvel-rivals"></a>
 ### Marvel Rivals: загрузка матча зависает на 0%
@@ -128,10 +146,15 @@ Windows 10/11 x64 · Распакуйте весь ZIP · Запустите `St
 
 Начните с **Phantom (THE FINALS)**, затем попробуйте **Phoenix (THE FINALS)**. Если игра подключается без Оптимизатора, но перестаёт при его включении, проверьте **Phantom (THE FINALS ALT)**: сервисы игры подключаются напрямую, а общие настройки Discord и YouTube сохраняются. Профиль не отключает проверку игры и не исправляет повреждённые файлы или сбои античита.
 
+<a id="goose-goose-duck"></a>
+### Goose Goose Duck
+
+Выберите **Argon (Goose Goose Duck)** до запуска игры. Сравните вход в одну и ту же комнату с друзьями. Голосовой чат проверьте отдельно.
+
 <a id="game-steps"></a>
 ### Как проверить игровой профиль
 
-1. Обновитесь до **v4.5.0** и закройте игру.
+1. Обновитесь до **v4.6.0** и закройте игру.
 2. Откройте **«Стратегии → Для игр»**, выберите игру или найдите её по полному названию.
 3. Выберите профиль и нажмите **«Применить»**. Убедитесь, что Оптимизатор включён и выбранный вариант отображается как активный.
 4. Запустите игру; проверьте вход, лобби, матч и голосовой чат.
@@ -147,14 +170,15 @@ Windows 10/11 x64 · Распакуйте весь ZIP · Запустите `St
 
 | Семейство | Когда попробовать |
 |---|---|
-| **Phantom**, **Phantom Stealth** | Начальный выбор для сайтов, видео и голосовой связи |
+| **Phantom** | Начальный выбор для сайтов, видео и голосовой связи |
+| **Argon** | Альтернатива для ручной проверки, если после смены сети перестал открываться отдельный сервис |
 | **Phoenix**, **Phoenix ALT** | Альтернатива, в том числе при долгой проверке обновлений Discord |
 | **Phantom Phoenix**, **Phantom Phoenix ALT** | Гибридные варианты с другим способом веб-подключения Discord |
 | **Vector**, **Prism** | Дополнительные способы подключения, если предыдущие варианты не подходят сети |
 
-В **«Общие»** доступны эти восемь стратегий и автоподбор с повторной проверкой. В **«Мои стратегии»** находятся пользовательские профили. Поиск учитывает название, описание и полное название игры; карточки **«Недавно использованные»** помогают вернуться к трём последним применённым вариантам.
+В **«Стратегиях»** нажмите **«Автоподбор» → «Проверить и подобрать»**. StabiLink учитывает удачные варианты в этой сети и перепроверяет результат. Если уже выбран Argon, игровой или собственный профиль, переход нужно подтвердить. Профили для конкретных игр выбирайте вручную.
 
-Автосмена резервного варианта при сбоях, запоминание удачных вариантов и группировка отправки пакетов доступны как дополнительные настройки и выключены по умолчанию. Ускоренный движок работает независимо от них. Набор возможностей зависит от стратегии; настройки применяются при следующем запуске Оптимизатора. История обучения хранится зашифрованной на компьютере. [Настройки →](docs/CONTROL_CENTER.md#стратегии)
+В дополнительных настройках Оптимизатора можно включить возврат проверенной стратегии при повторных сбоях. Во время игры или звонка переключение приостанавливается. «Запоминать удачные варианты» сохраняет результаты отдельно для каждой сети и адреса сайта.
 
 <a id="modules"></a>
 ## VPN, DNS и управление подключением
@@ -172,7 +196,7 @@ Windows 10/11 x64 · Распакуйте весь ZIP · Запустите `St
 
 **SecureLink, TurboDNS и WARP включаются по одному.** Оптимизатор трафика может работать отдельно или с любым из этих режимов. В SecureLink можно выбрать установленную игру, её папку или `.exe`; изменения маршрутов применяются при следующем подключении VPN. Маршрутизация через VPN и игровой профиль Оптимизатора — разные настройки. [Матрица совместимости →](docs/MODES.md)
 
-Другие игры также можно выбирать для маршрутизации SecureLink. Это не означает наличие отдельного профиля: встроенный каталог v4.5.0 содержит именно десять игр из [таблицы](#games).
+Установленную игру можно направить через SecureLink, даже если её нет среди [11 игр](#games) в каталоге Оптимизатора. После переноса папки игры нажмите **«Проверить файлы»**. Изменения действуют со следующего подключения SecureLink.
 
 <a id="performance"></a>
 ## Performance Hub: подготовка Windows к игре
@@ -192,11 +216,11 @@ Windows 10/11 x64 · Распакуйте весь ZIP · Запустите `St
 <a id="interface"></a>
 ## Компактное окно и Центр управления
 
-В компактном окне доступны основные статусы и быстрые действия. В расширенном режиме откроются «Обзор», каталог стратегий, маршруты SecureLink, статистика, диагностика, логи и утилиты. StabiLink продолжает работать в трее.
+В компактном окне нажмите **«Подробнее»**, чтобы посмотреть результаты проверок. Подпись **«Вместе с VPN»** предупреждает, что кнопка питания выключит сразу два режима. В расширенном окне доступны поиск, статистика, диагностика и настройки. Для быстрого перехода к разделу используйте **Ctrl+K**.
 
 <table>
 <tr><th>Компактное окно</th><th>Центр управления</th></tr>
-<tr><td width="30%"><img src="assets/compact-window.png" alt="Компактное окно StabiLink Desktop 4.5.0, демонстрационные данные" width="280"></td><td><img src="assets/control-center.png" alt="Обзор подключения StabiLink Desktop 4.5.0, демонстрационные данные" width="760"></td></tr>
+<tr><td width="30%"><img src="assets/compact-window.png" alt="Компактное окно StabiLink Desktop 4.6.0, демонстрационные данные" width="280"></td><td><img src="assets/control-center.png" alt="Обзор подключения StabiLink Desktop 4.6.0, демонстрационные данные" width="760"></td></tr>
 </table>
 
 [Диагностика](docs/CONTROL_CENTER.md#диагностика) показывает состояние подключения и собирает отчёт для поддержки. В [статистике](docs/CONTROL_CENTER.md#статистика) отдельно видны проверки сервисов, история Оптимизатора на этом ПК и трафик SecureLink по устройствам подписки. TCP-отклик в этой таблице измеряется до контрольных сервисов.
@@ -204,7 +228,14 @@ Windows 10/11 x64 · Распакуйте весь ZIP · Запустите `St
 <a id="plans"></a>
 ## FREE и PRO
 
-Все общие и игровые стратегии, Game Filter, TurboDNS, WARP, диагностика и обновления доступны FREE. SecureLink VPN, маршрутизация процессов, Performance Hub и Sub URL входят в PRO.
+| | FREE | PRO |
+|---|---|---|
+| Устройства в тарифе | 2 | 5 |
+| Оптимизатор, игровые профили, Game Filter, TurboDNS, WARP, проверка связи и обновления | Да | Да |
+| LingoLink на Windows, Performance Hub, SecureLink и ссылки для подключения телефона | — | Да |
+| Стоимость | Бесплатно | 99 ₽ или 70 Telegram Stars за 30 дней на аккаунт |
+
+У LingoLink отдельный месячный лимит аккаунта, общий для всех его устройств. [Подробнее о переводах](docs/LINGOLINK.md#limits).
 
 Актуальные цены, лимиты устройств и условия продления показаны в [личном кабинете](https://apps.stabilink.ru). Для каждого телефона создавайте отдельный слот Sub URL: он занимает место в лимите и позволяет независимо отключить устройство. [Подключить телефон →](docs/KARING.md)
 
@@ -213,7 +244,7 @@ Windows 10/11 x64 · Распакуйте весь ZIP · Запустите `St
 
 **Первый запуск FREE не требует покупки PRO или банковской карты.** Вход в бесплатный аккаунт нужен; его можно создать прямо в приложении по email.
 
-1. **[Скачайте ZIP v4.5.0 для Windows](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.5.0/StabiLink-Desktop-v4.5.0-win-x64.zip)**. Это готовое приложение. Если открываете [страницу релиза](https://github.com/sany86russ/StabiLink-Desktop/releases/tag/v4.5.0), раскройте **Assets** и выберите `StabiLink-Desktop-v4.5.0-win-x64.zip`; архивы **Source code** для установки не подходят. До запуска сверьте [SHA-256](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.5.0/StabiLink-Desktop-v4.5.0-win-x64.zip.sha256) по [инструкции проверки](docs/INSTALL.md#проверка-sha-256).
+1. **[Скачайте ZIP v4.6.0 для Windows](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip)**. Это готовое приложение. Если открываете [страницу релиза](https://github.com/sany86russ/StabiLink-Desktop/releases/tag/v4.6.0), раскройте **Assets** и выберите `StabiLink-Desktop-v4.6.0-win-x64.zip`; архивы **Source code** для установки не подходят. До запуска сверьте [SHA-256](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip.sha256) по [инструкции проверки](docs/INSTALL.md#проверка-sha-256).
 2. В Проводнике нажмите по ZIP правой кнопкой → **«Извлечь все…»**. Распакуйте всё в постоянную папку, например `C:\StabiLink`, затем откройте именно извлечённую папку.
 3. Запустите **`StabiLink.Desktop.exe`**. Если Windows скрывает расширения, файл называется **StabiLink.Desktop**, тип **«Приложение»**. Оставьте рядом папки `bin` и `lists`. Отдельного установщика нет; .NET включён в сборку.
 4. Подтвердите запрос прав администратора Windows. Прочитайте условия использования, отметьте согласие и нажмите **«Продолжить»**.
@@ -225,10 +256,12 @@ Windows 10/11 x64 · Распакуйте весь ZIP · Запустите `St
 Как проверить скачивание в PowerShell из папки загрузок:
 
 ```powershell
-Get-FileHash .\StabiLink-Desktop-v4.5.0-win-x64.zip -Algorithm SHA256
+Get-FileHash .\StabiLink-Desktop-v4.6.0-win-x64.zip -Algorithm SHA256
 ```
 
-Сравните результат с `.sha256` этого же релиза. [Подробная установка и помощь при запуске](docs/INSTALL.md).
+SHA-256 публичного ZIP для Windows x64 — `bd4eb88badde6c94033e04afb6e68627f8a0ec3e1c4041592f0859008ea64ce3`.
+
+Сравните результат с файлом `.sha256` из того же релиза. [Подробная установка и помощь при запуске](docs/INSTALL.md).
 
 **Уже пользуетесь StabiLink?** Предпочтителен встроенный обновлятор: он сохраняет настройки и вход. Крестик окна сворачивает приложение в трей; для ручного обновления нужен **«Выход» в меню значка рядом с часами**. Сохраните старую папку, распакуйте новую отдельно и до первого запуска перенесите свой `local.json` на этом же ПК. Не запускайте две копии и не заменяйте работающий EXE. [Пошаговое обновление с сохранением настроек](docs/INSTALL.md#обновление).
 
@@ -251,7 +284,7 @@ Get-FileHash .\StabiLink-Desktop-v4.5.0-win-x64.zip -Algorithm SHA256
 
 ### Discord зависает на Checking for updates, Starting или RTC Connecting?
 
-В v4.5.0 сначала проверьте **Phantom** или уже выбранный игровой профиль Phantom. После применения стратегии перезапустите Discord. Если проблема осталась, сравните Phoenix, Phoenix ALT или Phantom Phoenix, затем используйте автоподбор и диагностику. Проверьте отдельно загрузку клиента, вход и голосовой канал. Работа сайта не доказывает исправность звонка. [FAQ →](docs/FAQ.md#discord-youtube)
+В v4.6.0 сначала проверьте **Phantom** или уже выбранный игровой профиль Phantom. После применения стратегии перезапустите Discord. Если проблема осталась, сравните Phoenix, Phoenix ALT или Phantom Phoenix, затем используйте автоподбор и диагностику. Проверьте отдельно загрузку клиента, вход и голосовой канал. Работа сайта не доказывает исправность звонка. [FAQ →](docs/FAQ.md#discord-youtube)
 
 ### YouTube буферизирует или пишет «Нет подключения к интернету»?
 
@@ -277,8 +310,9 @@ Get-FileHash .\StabiLink-Desktop-v4.5.0-win-x64.zip -Algorithm SHA256
 | [FAQ](docs/FAQ.md) | Игры, Discord, YouTube, обновления, устройства и аккаунт |
 | [Sub URL](docs/SUB_URL.md) | Персональные слоты, импорт, смена и потеря телефона |
 | [Karing: Android и iPhone](docs/KARING.md) | Пошаговое подключение со скриншотами |
+| [LingoLink](docs/LINGOLINK.md) | Перевод, титры, чат, локальная память и остаток на месяц |
 | [Приватность и журналы](docs/PRIVACY_AND_LOGS.md) | Сбор отчёта и безопасная передача в поддержку |
-| [История версий](CHANGELOG.md) | v4.5.0 и предыдущие релизы |
+| [История версий](CHANGELOG.md) | v4.6.0 и предыдущие релизы |
 | [Публикация релизов](docs/RELEASE_PROCESS.md) | Процесс поставки и проверки готового пакета |
 
 [**Все Releases**](https://github.com/sany86russ/StabiLink-Desktop/releases) · [**Сообщить об ошибке**](https://github.com/sany86russ/StabiLink-Desktop/issues/new/choose) · [Обсуждения](https://github.com/sany86russ/StabiLink-Desktop/discussions) · [Помочь документации](CONTRIBUTING.md)
@@ -293,37 +327,39 @@ Get-FileHash .\StabiLink-Desktop-v4.5.0-win-x64.zip -Algorithm SHA256
 <a id="english"></a>
 ## StabiLink Desktop — game connectivity, Discord and YouTube on Windows
 
-**Windows 10/11 x64 · 39 strategies · 10 games · Free Optimizer · Optional PRO VPN**
+**Windows 10/11 x64 · 50 strategies · 11 games · Free Optimizer · LingoLink and SecureLink in PRO**
 
-[**Download Windows ZIP v4.5.0**](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.5.0/StabiLink-Desktop-v4.5.0-win-x64.zip) · [Release history](CHANGELOG.md#v450) · [Website](https://stabilink.ru) · [Account](https://apps.stabilink.ru) · [Русский](#navigation)
+[**Download Windows ZIP v4.6.0**](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip) · [Release history](CHANGELOG.md#v460) · [Website](https://stabilink.ru) · [Account](https://apps.stabilink.ru) · [Русский](#navigation)
 
 StabiLink.Desktop brings connection profiles, secure DNS, selective VPN routing, diagnostics and PC preparation into one Windows app. Try a game profile when traffic filtering prevents sign-in, a lobby connection or joining a match. For everyday services, start with the general Phantom strategy or automatic selection.
 
 This is the official public distribution and documentation repository. **StabiLink application source code is private.** Download the ready-to-run ZIP from Releases. GitHub's automatic “Source code” archives contain this documentation and are not application installers.
 
-### What's new in 4.5.0
+### What's new in 4.6.0
 
-- **Cloudflare WARP** is available to Free and Pro users from Connection, Overview, the compact window and the Windows tray. StabiLink registers the device after you accept Cloudflare's terms. Enable WARP autoconnect under Settings → Startup if you want it to connect when StabiLink starts.
-- **Connection and tray.** SecureLink, TurboDNS and WARP have separate cards. The tray shows live status indicators next to the mode names and Traffic Optimizer.
-- **WARP diagnostics.** Check connection stages and Cloudflare connectivity. Recovery tools can reset the WARP profile.
-- **Optimizer and updates.** This release includes the x17 engine and the changes from 4.4.1, including improvements to traffic processing, DNS checks and update rollback.
+- Lower Optimizer CPU use, a faster catalog, redesigned compact and expanded views, settings search with **Ctrl+K** and a notification bell.
+- Check Discord and YouTube on the current network before switching strategies. Restore the previous option if needed.
+- Find games in the SecureLink library, check moved files, and reconnect to apply the new rules.
+- **[LingoLink for PRO](docs/LINGOLINK.md)** translates selected text (**Alt+Ё**), changing subtitles (**Ctrl+Alt+S**) and chat (**Ctrl+Alt+C**). Copy translated replies into the game yourself. [Try the offline examples](https://stabilink.ru/#lingolink).
+- Screenshots stay on the PC. Online translation sends recognized text and reply drafts to OpenAI. Windows encrypts local translation memory, enabled by default for up to 30 days. You can clear or disable it. The monthly translation allowance is shared across devices on the account.
 
 ### Supported game profiles
 
-All **31 game profiles are free**. The app currently shows Russian labels: open **«Расширенный режим» (Expanded mode) → «Стратегии» (Strategies) → «Для игр» (For games)**, select a profile and click **«Применить» (Apply) before starting the game**. Automatic selection compares eight general strategies; it does not test game sessions.
+All **42 game profiles are free**. The app currently shows Russian labels: open **«Расширенный режим» (Expanded mode) → «Стратегии» (Strategies) → «Для игр» (For games)**, select a profile and click **«Применить» (Apply) before starting the game**. Automatic selection compares eight general strategies; it does not test game sessions.
 
 | Game | Connection scenario | Available profiles |
 |---|---|---|
-| **[Aion 2 (GLOBAL)](#aion-2-global-en)** | Authorization/login errors, launcher or game connection timeout | Phantom (Aion 2), Phoenix (Aion 2), Phantom (Aion 2 ALT) |
-| **WARDOGS** | Sign-in errors, failed match connection, return to menu | Phantom, Phantom ALT, Phoenix, Phoenix ALT |
-| **Mistfall Hunter** | Login timeout or connection loss | Phantom (MH), Phoenix (MH), Phantom (MH ALT) |
-| **PEAK** | Joining friends or a co-op lobby | Phantom, Phoenix, Phantom ALT |
-| **R.E.P.O.** | Room creation, joining friends or voice connection | Phantom, Phoenix, Phantom ALT |
-| **Fallout 76** | Connecting to a world or losing the server connection | Phantom, Phoenix, Phantom ALT |
-| **Rainbow Six Siege** | Connection errors, including 2-0x0000C015 | Phantom, Phoenix, Phantom ALT |
-| **Dead by Daylight** | Login or game-service connection errors | Phantom, Phoenix, Phantom ALT |
-| **Marvel Rivals** | Match loading stuck at 0% | Phantom, Phoenix, Phantom ALT |
-| **THE FINALS** | Service connection errors, including TFGE0001 | Phantom, Phoenix, Phantom ALT |
+| **[Aion 2 (GLOBAL)](#aion-2-global-en)** | Authorization/login errors, launcher or game connection timeout | Phantom (Aion 2), Phoenix (Aion 2), Phantom (Aion 2 ALT), Argon (Aion 2) |
+| **WARDOGS** | Sign-in errors, failed match connection, return to menu | Phantom, Phantom ALT, Phoenix, Phoenix ALT, Argon (WARDOGS) |
+| **Mistfall Hunter** | Login timeout or connection loss | Phantom (MH), Phoenix (MH), Phantom (MH ALT), Argon (Mistfall Hunter) |
+| **PEAK** | Joining friends or a co-op lobby | Phantom, Phoenix, Phantom ALT, Argon (PEAK) |
+| **R.E.P.O.** | Room creation, joining friends or voice connection | Phantom, Phoenix, Phantom ALT, Argon (R.E.P.O.) |
+| **Fallout 76** | Connecting to a world or losing the server connection | Phantom, Phoenix, Phantom ALT, Argon (Fallout 76) |
+| **Rainbow Six Siege** | Connection errors, including 2-0x0000C015 | Phantom, Phoenix, Phantom ALT, Argon (Rainbow Six Siege) |
+| **Dead by Daylight** | Login or game-service connection errors | Phantom, Phoenix, Phantom ALT, Argon (Dead by Daylight) |
+| **Marvel Rivals** | Match loading stuck at 0% | Phantom, Phoenix, Phantom ALT, Argon (Marvel Rivals) |
+| **THE FINALS** | Service connection errors, including TFGE0001 | Phantom, Phoenix, Phantom ALT, Argon (THE FINALS) |
+| **Goose Goose Duck** | Lobby or voice connection issues | Argon (Goose Goose Duck) |
 
 <a id="aion-2-global-en"></a>
 **Aion 2 (GLOBAL):** start with **Phantom (Aion 2)** and apply it before launching the game. If needed, close the game and launcher before comparing **Phoenix (Aion 2)** and **Phantom (Aion 2 ALT)** one at a time. Keep Game Filter enabled and leave `list-general.txt` / `ipset-all.txt` unchanged: the game's address scope is included. Discord/YouTube rules are retained; test actual voice, video and game connection separately. A user reported Aion 2 working; this does not establish every variant, provider or long session.
@@ -343,9 +379,10 @@ Changes are based on reproducible symptoms, timestamps, diagnostics and privacy-
 | All general/game profiles, Game Filter, TurboDNS, Cloudflare WARP, diagnostics and updates | FREE / PRO |
 | SecureLink VPN and selected application/site routing | PRO |
 | Performance Hub and game-session summaries | PRO |
+| LingoLink screen translation, subtitles and chat on Windows | PRO |
 | Personal Sub URL for Android/iPhone clients | PRO |
 
-See the [account dashboard](https://apps.stabilink.ru) for current prices and device limits. Each phone should have its own Sub URL slot. Telegram is optional.
+FREE includes two devices. PRO includes five devices for 99 ₽ or 70 Telegram Stars per account for 30 days. See the [account dashboard](https://apps.stabilink.ru) for current prices and device limits. Each phone should have its own Sub URL slot. Telegram is optional.
 
 **Optimizer**, **SecureLink VPN** and **Performance Hub** have different purposes. A game strategy adjusts Optimizer traffic rules. SecureLink chooses which traffic uses a VPN. Performance Hub manages supported Windows settings and monitors resource pressure. SecureLink, TurboDNS and WARP run one at a time. Traffic Optimizer can run on its own or alongside any one of them.
 
@@ -355,17 +392,17 @@ SecureLink application rules route IPv4. IPv6 is supported for selected domains 
 
 FREE needs an account but does not require PRO or a payment card. You can create a free account inside the app using your email. The instructions below include the actual Russian button labels shown by the app.
 
-1. **[Download the ready-to-run Windows ZIP](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.5.0/StabiLink-Desktop-v4.5.0-win-x64.zip)** and its [SHA-256 file](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.5.0/StabiLink-Desktop-v4.5.0-win-x64.zip.sha256); compare the checksum before running the app. On the [release page](https://github.com/sany86russ/StabiLink-Desktop/releases/tag/v4.5.0), expand **Assets** and choose **StabiLink-Desktop-v4.5.0-win-x64.zip**. GitHub's **Source code** archives are not installers.
+1. **[Download the ready-to-run Windows ZIP](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip)** and its [SHA-256 file](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip.sha256); compare the checksum before running the app. On the [release page](https://github.com/sany86russ/StabiLink-Desktop/releases/tag/v4.6.0), expand **Assets** and choose **StabiLink-Desktop-v4.6.0-win-x64.zip**. GitHub's **Source code** archives are not installers.
 2. In File Explorer, right-click the ZIP and choose **Extract All…**. Extract every file to a permanent writable folder, then open that extracted folder.
 3. Run **`StabiLink.Desktop.exe`**. When Windows hides extensions, it appears as **StabiLink.Desktop**, type **Application**. Keep the `bin` and `lists` folders beside it. There is no separate setup program; the .NET runtime is included.
 4. Approve the Windows administrator prompt. Read the terms, select the consent checkbox if you agree and click **«Продолжить» (Continue)**.
 5. Open **«Email код» (Email code)**, enter your email and click **«Получить код» (Get code)**. Enter the six digits from the email, then click **«Проверить код» (Verify code)**. A new email can create a new account. If you already paid for PRO, use the same linked email/account. Telegram is optional; password, QR and device-code sign-in are also available.
 6. After sign-in, review the suggested options in **«Быстрая настройка» (Quick setup)**. Choose **«Применить настройки» (Apply settings)** or **«Настрою вручную» (Set up manually)**.
 7. For a game, open **«Расширенный режим» → «Стратегии» → «Для игр»**, choose your game and profile, then click **«Применить»**. For WARDOGS start with **Phantom (WARDOGS)**. If Control Center is already open, start at «Стратегии». Enable the Optimizer using the large power button before launching the game. Game profiles need neither PRO nor VPN.
-8. For Discord/YouTube start with the general **Phantom** strategy or **«Автоподбор» (Auto-select)**. Automatic selection tests general strategies; compare game profiles manually. Check the real video, voice call or game after the connection test.
+8. For Discord/YouTube start with the general **Phantom** strategy or **«Автоподбор» (Auto-select)**. Auto-select checks your current connection and asks before switching away from Argon, game profiles or custom strategies. Compare game profiles manually. Check the real video, voice call or game after the connection test.
 
 ```powershell
-Get-FileHash .\StabiLink-Desktop-v4.5.0-win-x64.zip -Algorithm SHA256
+Get-FileHash .\StabiLink-Desktop-v4.6.0-win-x64.zip -Algorithm SHA256
 ```
 
 Compare the result with the release's `.sha256` file. If Windows blocks launch, keep the exact message and contact [support](SUPPORT.md); do not disable antivirus or replace individual runtime files.

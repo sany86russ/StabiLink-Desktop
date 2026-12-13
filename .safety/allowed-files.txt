@@ -24,6 +24,8 @@ assets/strategies.png
 assets/statistics.png
 assets/diagnostics.png
 assets/utilities.png
+assets/lingolink.png
+assets/lingolink-chat.png
 assets/settings.png
 assets/auth-device-type.png
 assets/auth-device-code.png
@@ -52,6 +54,7 @@ docs/FAQ.md
 docs/FIRST_START.md
 docs/CONTROL_CENTER.md
 docs/KARING.md
+docs/LINGOLINK.md
 docs/SUB_URL.md
 docs/INSTALL.md
 docs/MODES.md

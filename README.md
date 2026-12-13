@@ -88,16 +88,16 @@ Windows 10/11 x64 · Распакуйте весь ZIP · Запустите `St
 <a id="aion-2-global"></a>
 ### Aion 2 (GLOBAL): ошибка авторизации, входа или подключения
 
-Откройте **«Стратегии → Для игр → Aion 2»** и примените **Phantom (Aion 2)** до запуска игры. Если ошибка входа или соединения сохраняется, полностью закройте игру и лаунчер, затем по одному сравните **Phoenix (Aion 2)** и **Phantom (Aion 2 ALT)**.
+Откройте **«Стратегии → Для игр → Aion 2»** и примените **Phantom (Aion 2)** до запуска игры. Если ошибка входа или соединения сохраняется, полностью закройте игру и лаунчер, затем по одному сравните **Phoenix (Aion 2)**, **Phantom (Aion 2 ALT)** и **Argon (Aion 2)**.
 
 **Game Filter можно оставить включённым.** Адресная область Aion 2 уже входит в профили: добавлять подсети в `list-general.txt` или `ipset-all.txt` не требуется. Правила Discord и YouTube сохранены; проверяйте голос, видео и реальное игровое подключение отдельно.
 
-Работа Aion 2 подтверждена пользовательской проверкой. Это не означает проверки всех трёх вариантов на каждом провайдере или длительной одновременной игры с голосом и видео. Очередь, обслуживание серверов и ограничения аккаунта требуют отдельной проверки.
+Работа Aion 2 подтверждена пользовательской проверкой. Это не означает проверки всех вариантов на каждом провайдере или длительной одновременной игры с голосом и видео. Очередь, обслуживание серверов и ограничения аккаунта требуют отдельной проверки.
 
 <a id="wardogs"></a>
 ### WARDOGS: не подключается к матчу, ошибка входа или разрыв соединения
 
-Если WARDOGS уже работает с обычным **Phantom** или **Argon**, можно остаться на нём. При проблемах с входом или матчем откройте **«Стратегии → Для игр → WARDOGS»**. Начните с **Phantom (WARDOGS)**, затем по одному сравните **Phantom (WARDOGS ALT)**, **Phoenix (WARDOGS)** и **Phoenix (WARDOGS ALT)**. Применяйте вариант до запуска игры и проверяйте вход и реальный матч. Ещё один вариант для сравнения — **Argon (WARDOGS)**.
+Если WARDOGS уже работает с обычным **Phantom** или **Argon**, можно остаться на нём. При проблемах с входом или матчем откройте **«Стратегии → Для игр → WARDOGS»**. Начните с **Phantom (WARDOGS)**, затем по одному сравните **Phantom (WARDOGS ALT)**, **Phoenix (WARDOGS)**, **Phoenix (WARDOGS ALT)** и **Argon (WARDOGS)**. Применяйте вариант до запуска игры и проверяйте вход и реальный матч.
 
 Профили дают разные способы подключения веб-сервисов и авторизации с отдельными игровыми правилами. Если Wardogs возвращает в меню, сопоставьте точное время сбоя с журналом StabiLink. Очередь, обслуживание или недоступность серверов WARDOGS требуют отдельной проверки.
 
@@ -119,17 +119,17 @@ Windows 10/11 x64 · Распакуйте весь ZIP · Запустите `St
 <a id="coop"></a>
 ### PEAK и R.E.P.O.: подключение к друзьям, лобби и голосовой чат
 
-Выберите нужную игру и примените её Phantom. Если создание комнаты или вход к друзьям не работает, попробуйте Phoenix, затем Phantom ALT для этой же игры. После смены заново проверьте создание лобби, приглашение друга и голосовую связь. Исправная страница магазина или работающий Discord не подтверждают соединение с кооперативной сессией.
+Выберите нужную игру и примените её Phantom. Если создание комнаты или вход к друзьям не работает, сравните Phoenix, Phantom ALT и Argon для этой же игры. После смены заново проверьте создание лобби, приглашение друга и голосовую связь. Исправная страница магазина или работающий Discord не подтверждают соединение с кооперативной сессией.
 
 <a id="fallout-76"></a>
 ### Fallout 76: потеря связи с сервером и вход в мир
 
-В каталоге **Fallout 76** начните с Phantom, затем сравните Phoenix и Phantom ALT. Проверяйте именно вход в игровой мир и дальнейшую сессию. Успешная авторизация в лаунчере не равна исправному соединению игры.
+В каталоге **Fallout 76** начните с Phantom, затем сравните Phoenix, Phantom ALT и Argon. Проверяйте именно вход в игровой мир и дальнейшую сессию. Успешная авторизация в лаунчере не равна исправному соединению игры.
 
 <a id="rainbow-six-siege"></a>
 ### Rainbow Six Siege: ошибка соединения 2-0x0000C015
 
-Выберите **Rainbow Six Siege**, примените Phantom и повторите вход в матч. Если ошибка 2-0x0000C015 сохраняется, сравните Phoenix и Phantom ALT. Код ошибки не доказывает фильтрацию трафика: также проверьте состояние серверов игры и обычное подключение.
+Выберите **Rainbow Six Siege**, примените Phantom и повторите вход в матч. Если ошибка 2-0x0000C015 сохраняется, сравните Phoenix, Phantom ALT и Argon. Код ошибки не доказывает фильтрацию трафика: также проверьте состояние серверов игры и обычное подключение.
 
 <a id="dead-by-daylight"></a>
 ### Dead by Daylight: ошибка подключения к сервисам игры
@@ -139,7 +139,7 @@ Windows 10/11 x64 · Распакуйте весь ZIP · Запустите `St
 <a id="marvel-rivals"></a>
 ### Marvel Rivals: загрузка матча зависает на 0%
 
-Выберите **Marvel Rivals** и сравните три профиля последовательно. Предусмотрена отдельная обработка начала подключения к матчу; первое соединение может занять больше времени. Проверяйте завершение загрузки и игровой процесс, а не только главное меню.
+Выберите **Marvel Rivals** и проверяйте по одному профилю за запуск. Начните с Phantom. При повторном сбое попробуйте Phoenix, Phantom ALT или Argon. Предусмотрена отдельная обработка начала подключения к матчу; первое соединение может занять больше времени. Проверяйте завершение загрузки и игровой процесс, а не только главное меню.
 
 <a id="the-finals"></a>
 ### THE FINALS: TFGE0001 и конфликт с Оптимизатором
@@ -362,9 +362,9 @@ All **42 game profiles are free**. The app currently shows Russian labels: open 
 | **Goose Goose Duck** | Lobby or voice connection issues | Argon (Goose Goose Duck) |
 
 <a id="aion-2-global-en"></a>
-**Aion 2 (GLOBAL):** start with **Phantom (Aion 2)** and apply it before launching the game. If needed, close the game and launcher before comparing **Phoenix (Aion 2)** and **Phantom (Aion 2 ALT)** one at a time. Keep Game Filter enabled and leave `list-general.txt` / `ipset-all.txt` unchanged: the game's address scope is included. Discord/YouTube rules are retained; test actual voice, video and game connection separately. A user reported Aion 2 working; this does not establish every variant, provider or long session.
+**Aion 2 (GLOBAL):** start with **Phantom (Aion 2)** and apply it before launching the game. If needed, close the game and launcher before comparing **Phoenix (Aion 2)**, **Phantom (Aion 2 ALT)** and **Argon (Aion 2)** one at a time. Keep Game Filter enabled and leave `list-general.txt` / `ipset-all.txt` unchanged: the game's address scope is included. Discord/YouTube rules are retained; test actual voice, video and game connection separately. A user reported Aion 2 working; this does not establish every variant, provider or long session.
 
-If WARDOGS already works with the general **Phantom** strategy, you can keep using it. If sign-in or joining a match fails, start with **Phantom (WARDOGS)** and compare the alternatives one at a time. Keep SecureLink settings the same during the comparison. Check sign-in, lobby, a real match and voice independently. THE FINALS ALT keeps the game's connection direct while retaining Discord/YouTube handling.
+If WARDOGS already works with the general **Phantom** or **Argon** strategy, you can keep using it. If sign-in or joining a match fails, start with **Phantom (WARDOGS)** and compare the alternatives one at a time. Keep SecureLink settings the same during the comparison. Check sign-in, lobby, a real match and voice independently. THE FINALS ALT keeps the game's connection direct while retaining Discord/YouTube handling.
 
 Symptoms guide troubleshooting; they do not establish the cause of an error. Profiles do not fix every crash, anti-cheat error, account restriction, maintenance window or server outage. No universal ping reduction or FPS increase is promised.
 

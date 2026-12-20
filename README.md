@@ -5,15 +5,15 @@
 
 # StabiLink Desktop
 
-**Настройте подключение к игре, голосовому чату и видео в одном приложении.**
+**Выберите подключение для игры, переведите задание на экране и узнайте, что нагружало ПК во время матча.**
 
 [![Последний релиз](https://img.shields.io/github/v/release/sany86russ/StabiLink-Desktop?label=релиз&color=16c7d9)](https://github.com/sany86russ/StabiLink-Desktop/releases/latest) [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-1d91d0)](#requirements)
 
-### [↓ Скачать StabiLink 4.6.0](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip)
+### [↓ Скачать StabiLink 4.6.1](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.1/StabiLink-Desktop-v4.6.1-win-x64.zip)
 
-**Windows x64 · ZIP · 140 МиБ** &nbsp; · &nbsp; [English](#english)
+**Windows x64 · ZIP · 143 МиБ** &nbsp; · &nbsp; [English](#english)
 
-[Первый запуск](#start) · [Обновление](#update) · [Игры](#games) · [Перевод](#lingolink) · [Тарифы](#plans) · [Все разделы](#navigation)
+[Что нового в 4.6.1](#new) · [Первый запуск](#start) · [Обновление](#update) · [Игры](#games) · [Перевод](#lingolink) · [Тарифы](#plans) · [Все разделы](#navigation)
 
 </div>
 
@@ -29,14 +29,14 @@
 <tr><td valign="top"><b>Компактный режим</b><br>Кнопка запуска, время сеанса и выбранный профиль.</td><td valign="top"><b>Центр управления</b><br>Проверка сервисов, выбор игр, диагностика и настройки. Нажмите <kbd>Ctrl</kbd> + <kbd>K</kbd> для поиска.</td></tr>
 </table>
 
-<sub>На снимках показана версия 4.6.0 с демонстрационными данными. Нажмите на снимок, чтобы рассмотреть детали.</sub>
+<sub>На снимках показан пример интерфейса с демонстрационными данными. В версии 4.6.1 изменились настройки приложений, перевода и автозапуска.</sub>
 
 **В PRO** можно [переводить реплики и чат поверх игры](#lingolink), [направлять выбранные приложения через VPN](#modules) и [готовить ПК к игре](#performance). Для игровых профилей и автоподбора достаточно FREE.
 
 <a id="start"></a>
 ## Быстрый старт и обновление
 
-1. **[Скачайте архив для Windows](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip)** и выберите в Проводнике **«Извлечь все…»**. Подойдёт постоянная папка, например `C:\StabiLink`. Оставьте рядом с приложением папки `bin` и `lists`.
+1. **[Скачайте архив для Windows](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.1/StabiLink-Desktop-v4.6.1-win-x64.zip)** и выберите в Проводнике **«Извлечь все…»**. Подойдёт постоянная папка, например `C:\StabiLink`. Оставьте рядом с приложением папки `bin` и `lists`.
 2. **Запустите `StabiLink.Desktop.exe`** из распакованной папки. Подтвердите запрос Windows, ознакомьтесь с условиями и нажмите **«Продолжить»**. В архив уже входит .NET.
 3. **Войдите по почте.** Нажмите **«Email код»**, укажите адрес и выберите **«Получить код»**. Введите шесть цифр из письма и нажмите **«Проверить код»**. Первый вход создаст бесплатный аккаунт. Если у вас есть PRO, войдите в тот же аккаунт.
 
@@ -54,17 +54,19 @@
 <details>
 <summary><b>Какой файл выбрать на GitHub и как проверить загрузку</b></summary>
 
-Откройте [Releases](https://github.com/sany86russ/StabiLink-Desktop/releases/latest) → **Assets** и выберите [StabiLink-Desktop-v4.6.0-win-x64.zip](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip). На этой странице размещены готовые выпуски, руководства и обсуждения. Исходный код приложения закрыт. В автоматических архивах GitHub **Source code** лежат материалы этой страницы.
+Откройте [Releases](https://github.com/sany86russ/StabiLink-Desktop/releases/latest) → **Assets** и выберите [StabiLink-Desktop-v4.6.1-win-x64.zip](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.1/StabiLink-Desktop-v4.6.1-win-x64.zip). На этой странице размещены готовые выпуски, руководства и обсуждения. Исходный код приложения закрыт. В автоматических архивах GitHub **Source code** лежат материалы этой страницы.
 
 Если Проводник скрывает расширения, ищите **StabiLink.Desktop** с типом **«Приложение»**. Отдельного установщика нет. Для проверки архива откройте PowerShell в папке загрузок и выполните команду.
 
 ```powershell
-Get-FileHash .\StabiLink-Desktop-v4.6.0-win-x64.zip -Algorithm SHA256
+Get-FileHash .\StabiLink-Desktop-v4.6.1-win-x64.zip -Algorithm SHA256
 ```
 
-SHA-256 публичного ZIP для Windows x64 — `bd4eb88badde6c94033e04afb6e68627f8a0ec3e1c4041592f0859008ea64ce3`.
+SHA-256 публичного ZIP для Windows x64 — `234cd4bfddb0986f62576494b4cadce790718b8545329596730ea8d344ca244f`.
 
-До первого запуска сравните результат с [контрольной суммой](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip.sha256) на [странице выпуска](https://github.com/sany86russ/StabiLink-Desktop/releases/tag/v4.6.0). [Как проверить SHA-256](docs/INSTALL.md#проверка-sha-256). [Подробная установка и помощь при запуске](docs/INSTALL.md).
+До первого запуска сравните результат с [контрольной суммой](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.1/StabiLink-Desktop-v4.6.1-win-x64.zip.sha256) на [странице выпуска](https://github.com/sany86russ/StabiLink-Desktop/releases/tag/v4.6.1). [Как проверить SHA-256](docs/INSTALL.md#проверка-sha-256). [Подробная установка и помощь при запуске](docs/INSTALL.md).
+
+Архив содержит файлы приложения без внешней папки. При распаковке укажите отдельный каталог. В инструкции внутри архива сокращённое имя `StabiLink.zip` означает скачанный ZIP с номером версии.
 
 </details>
 
@@ -72,7 +74,7 @@ SHA-256 публичного ZIP для Windows x64 — `bd4eb88badde6c94033e04a
 <details>
 <summary><b>Как обновиться и сохранить настройки</b></summary>
 
-Используйте встроенное обновление, чтобы сохранить настройки и вход. Для ручной установки откройте меню значка StabiLink рядом с часами и нажмите **«Выход»**. Крестик окна сворачивает приложение в трей.
+Для продолжения работы со старых версий требуется обновление до 4.6.1 или новее. Используйте встроенное обновление, чтобы сохранить настройки и вход. Для ручной установки откройте меню значка StabiLink рядом с часами и нажмите **«Выход»**. Крестик окна сворачивает приложение в трей.
 
 Сохраните старую папку. Распакуйте новую версию отдельно и до первого запуска перенесите свой `local.json` на том же ПК. Не запускайте две копии одновременно и не заменяйте работающий EXE. [Пошаговое обновление](docs/INSTALL.md#обновление).
 
@@ -96,7 +98,7 @@ Windows 10 или 11 **x64**, права администратора для с�
 | Подготовить ПК к игре | [Performance Hub](#performance) · [Утилиты](docs/CONTROL_CENTER.md#утилиты) |
 | Подключить Android или iPhone | [Karing со скриншотами](docs/KARING.md) · [Sub URL](docs/SUB_URL.md) |
 | Найти инструкцию или сообщить о сбое | [Все руководства](#docs) · [FAQ](docs/FAQ.md) · [Поддержка](SUPPORT.md) · [Создать Issue](https://github.com/sany86russ/StabiLink-Desktop/issues/new/choose) |
-| Посмотреть изменения | [Возможности 4.6.0](#new) · [Все версии](CHANGELOG.md) |
+| Посмотреть изменения | [Возможности 4.6.1](#new) · [Все версии](CHANGELOG.md) |
 | Управлять устройствами и подпиской | [FREE и PRO](#plans) · [Личный кабинет](https://apps.stabilink.ru/subscription) · [Сайт StabiLink](https://stabilink.ru) |
 
 <a id="plans"></a>
@@ -111,9 +113,9 @@ Windows 10 или 11 **x64**, права администратора для с�
 | Автоподбор для Discord и YouTube, Game Filter | ✓ | ✓ |
 | TurboDNS и WARP от Cloudflare | ✓ | ✓ |
 | Диагностика, восстановление и обновления | ✓ | ✓ |
-| [LingoLink](#lingolink) · перевод текста, титров и чата на Windows | — | ✓ |
-| [Performance Hub](#performance) · подготовка ПК и итоги сеанса | — | ✓ |
-| [SecureLink](#modules) · VPN для выбранных игр, сайтов и приложений | — | ✓ |
+| [LingoLink 2.0](#lingolink) · перевод на месте надписей, титры, чат и словарь | — | ✓ |
+| [Performance Hub 2.0](#performance) · режим для каждой игры и отчёт после матча | — | ✓ |
+| [SecureLink 2](#modules) · VPN по правилам игр, приложений и сайтов | — | ✓ |
 | [Karing и Happ](docs/KARING.md) · VPN на Android и iPhone | — | ✓ |
 | **Стоимость** | **Бесплатно** | **99 ₽ или 70 ⭐ за 30 дней** |
 
@@ -125,38 +127,34 @@ Windows 10 или 11 **x64**, права администратора для с�
 [Проверить стоимость продления в кабинете →](https://apps.stabilink.ru/subscription) &nbsp; · &nbsp; [Подключить телефон →](docs/KARING.md)
 
 <a id="new"></a>
-## Что нового в 4.6.0
+## Что нового в 4.6.1
 
-<table>
-<tr>
-<td width="34%" align="center" valign="middle"><a href="CHANGELOG.md#v460"><img src="assets/stabilink-v3.png" width="330" alt="StabiLink Desktop 4.6.0 с новым интерфейсом, ускоренным движком и переводом в играх"></a></td>
-<td valign="middle">
+<a href="CHANGELOG.md#v461"><img align="right" src="assets/stabilink-v3.png" width="216" alt="StabiLink 4.6.1. Меньше нагрузки на ПК, выбор игр для VPN, перевод и отчёт после матча"></a>
 
-**Меньше нагрузки во время игры.** Обновили движок Оптимизатора, снизили нагрузку на процессор, ускорили выбор стратегии и сократили расход памяти на историю сеансов.
+**Больше ресурсов для игры.** Desktop занимает меньше оперативной памяти даже в трее. Оптимизатор трафика пропускает лишние проверки во время матча, звонка или просмотра видео. Эти изменения работают и на FREE.
 
-**Связь с учётом вашей сети.** «Проверить и подобрать» проверяет Discord и YouTube. Если связь в порядке, Оптимизатор продолжает работать без перезапуска. Удачный вариант можно сохранить, предыдущий — вернуть.
+В PRO обновили сразу три инструмента.
 
-**Перевод поверх игры.** В PRO можно читать титры и отвечать команде на другом языке.
+- [**SecureLink 2**](#modules) различает две программы на одном сервере. Выберите, какую из них подключать через VPN.
+- [**LingoLink 2.0**](#lingolink) показывает перевод на месте текста. Можно запомнить область экрана, исправить имя героя в словаре и ответить команде на её языке.
+- [**Performance Hub 2.0**](#performance) запоминает режим для каждой игры. После матча сравните нагрузку с предыдущим сеансом и проверьте, хватало ли памяти.
 
-</td>
-</tr>
-</table>
+<br clear="all">
 
-- **Два вида окна.** В компактном режиме видны время сеанса и отклик SecureLink. Откройте «Подробнее», чтобы проверить связь. Подпись «Вместе с VPN» предупреждает, что кнопка питания выключит сразу два режима. В расширенном окне доступен поиск по **Ctrl+K**, а колокольчик показывает новые сообщения аккаунта.
-- **Игра через VPN.** Найдите игру в библиотеке SecureLink. После обновления игры нажмите «Проверить файлы» и при необходимости переподключитесь.
-- **Восстановление.** «Найти причину» подскажет следующий шаг. Можно проверить один браузер или открыть доступ к отдельному сайту.
+**Повторить подключение при входе в Windows** можно в «Настройки» → «Автоматизация». Включите «Запускать с Windows» и нажмите «Как сейчас». Чтобы быстро найти и закрепить действие, используйте **Ctrl+K** и **Ctrl+D**.
 
-[Все изменения](CHANGELOG.md#v460) · [Скачать для Windows x64](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip)
+[Все изменения](CHANGELOG.md#v461) · [Скачать ZIP для Windows x64](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.1/StabiLink-Desktop-v4.6.1-win-x64.zip)
 
 <a id="lingolink"></a>
-## LingoLink · Перевод поверх игры в PRO
+## LingoLink 2.0 · Перевод поверх игры в PRO
 
-[**Попробовать три режима в браузере →**](https://stabilink.ru/#lingolink) &nbsp; · &nbsp; [Открыть руководство со снимками](docs/LINGOLINK.md)
+[**Попробовать перевод в браузере →**](https://stabilink.ru/#lingolink) &nbsp; · &nbsp; [Открыть руководство со снимками](docs/LINGOLINK.md)
 
 На Windows откройте **«Утилиты» → «LingoLink»** и выберите язык перевода. Для первого раза попробуйте перевести одну строку задания.
 
 | Режим и клавиши | Что увидите |
 |---|---|
+| Перевести на месте<br>**Ctrl+Alt+T** | Обведите задание. На 45 секунд поверх него появится перевод. Удерживайте левый Shift для просмотра оригинала. |
 | Понять задание<br><kbd>Alt+Ё</kbd> | Обведите текст. Перевод появится поверх игры. |
 | Следить за диалогом<br><kbd>Ctrl+Alt+S</kbd> | Один раз выберите область титров. Перевод обновляется вместе с репликами. |
 | Ответить команде<br><kbd>Ctrl+Alt+C</kbd> | Читайте сообщения на своём языке и копируйте переведённый ответ в игру. |
@@ -167,12 +165,12 @@ Windows 10 или 11 **x64**, права администратора для с�
 
 </div>
 
-**Где остановить перевод.** В окне титров или чата нажмите **«Стоп»**. В настройках LingoLink можно изменить сочетания клавиш, размер текста, шрифт и фон.
+Нажмите **«Запомнить»**, чтобы вернуть область и расположение перевода при следующем запуске. Для титров и чата нажмите **«Стоп»**, когда закончите. Проверьте текст кнопкой **«Проверить распознавание»** без расхода лимита.
 
 <details>
 <summary><b>Что остаётся на компьютере и как расходуется лимит</b></summary>
 
-Снимки остаются на вашем ПК. Для онлайн-перевода распознанный текст и черновики ответов передаются в OpenAI. Не выделяйте личные данные и пароли.
+Снимки остаются на вашем ПК. Для онлайн-перевода в OpenAI передаются распознанный текст и черновики ответов. По желанию можно добавить контекст диалога. Дополнительный текст расходует до 160 символов на запрос. Не выделяйте личные данные и пароли.
 
 По умолчанию Windows шифрует локальную память переводов. Подходящие фразы можно повторно использовать в том же приложении до 30 дней. Память можно очистить или отключить. Вверху [настроек LingoLink](assets/lingolink.png) видны остаток запросов и символов на месяц и дата обновления. Новые онлайн-переводы зависят и от общего запаса сервиса.
 
@@ -200,7 +198,7 @@ Windows 10 или 11 **x64**, права администратора для с�
 <a id="game-steps"></a>
 ### Как проверить игровой профиль
 
-1. Обновитесь до **4.6.0**, закройте игру и откройте **«Стратегии» → «Для игр»**.
+1. Обновитесь до **4.6.1**, закройте игру и откройте **«Стратегии» → «Для игр»**.
 2. Найдите игру по названию. Выберите профиль и нажмите **«Применить»**. Убедитесь, что Оптимизатор включён и нужный профиль активен.
 3. Запустите игру. Проверьте вход, лобби, матч и голосовой чат по отдельности.
 4. Если проблема осталась, закройте игру и попробуйте следующий вариант. Меняйте только один параметр за раз, сохраняя настройки SecureLink.
@@ -381,22 +379,28 @@ Windows 10 или 11 **x64**, права администратора для с�
 | **Game Filter**<br><sub>FREE / PRO</sub> | Обработка игрового и голосового трафика внутри Оптимизатора |
 | **TurboDNS**<br><sub>FREE / PRO</sub> | Защищённые DNS-запросы, выбор сервиса и кэш адресов |
 | **WARP от Cloudflare**<br><sub>FREE / PRO</sub> | Системное подключение через Cloudflare |
-| **SecureLink VPN**<br><sub>PRO</sub> | Туннельное подключение и маршруты выбранных игр и приложений |
-| **LingoLink**<br><sub>PRO</sub> | Перевод выделенного текста, титров и чата на Windows |
-| **Performance Hub**<br><sub>PRO</sub> | Подготовка Windows к игре и восстановление настроек |
+| **SecureLink 2**<br><sub>PRO</sub> | VPN для выбранных приложений, сайтов и сетевых адресов |
+| **LingoLink 2.0**<br><sub>PRO</sub> | Перевод на экране, титры, чат, игровые профили и словарь |
+| **Performance Hub 2.0**<br><sub>PRO</sub> | Подготовка Windows, режим на игру и сравнение матчей |
 | **Sub URL**<br><sub>PRO</sub> | Персональная подписка для клиентов на Android и iOS |
 | **Диагностика, статистика, журналы**<br><sub>FREE / PRO</sub> | Проверки сервисов, состояние модулей, данные для поддержки |
 
 **Можно ли включить всё сразу?** Выберите один режим подключения — SecureLink, TurboDNS или WARP. Оптимизатор работает отдельно или вместе с любым из них. [Таблица совместимости →](docs/MODES.md)
 
-**Когда нужен SecureLink для игры?** Если вы хотите направить соединения игры через VPN, найдите игру в библиотеке SecureLink, выберите папку или укажите файл `.exe`. Подойдёт даже игра, которой нет в [каталоге Оптимизатора](#games). После переноса папки нажмите **«Проверить файлы»**. Изменения вступят в силу при следующем подключении SecureLink.
+### SecureLink 2 · PRO
 
-**Что пойдёт через VPN?** Приоритет имеют прямые исключения. Правила приложений работают с IPv4. Для IPv6 используются отдельные настройки адресов и доменов при поддержке сервера. [Подробнее о маршрутах](docs/MODES.md).
+1. Включите Оптимизатор трафика. Откройте **«Подключение» → SecureLink → «Игры и приложения»**. Найдите игру в библиотеке или укажите её сетевой EXE. Можно добавить игру, которой нет в [каталоге стратегий](#games).
+2. Подключите SecureLink. С работающим Оптимизатором второй движок выбирается автоматически. Если включили Оптимизатор позднее, переподключите SecureLink между матчами. Автономное подключение без Оптимизатора тоже доступно.
+3. Запустите игру после подключения. Если меняли правила, сначала переподключите SecureLink и перезапустите игру. После переноса папки нажмите **«Проверить файлы»**.
+
+Две программы могут обращаться к одному серверу. SecureLink 2 различает их соединения по приложению. Правила сайтов, сетевых адресов и прямые исключения учитываются отдельно. Остальной трафик идёт напрямую с учётом настроек Оптимизатора. [Подробнее о маршрутах и отчёте](docs/MODES.md#securelink2).
 
 <a id="performance"></a>
-## Performance Hub: подготовка Windows к игре
+## Performance Hub 2.0 · Подготовка и разбор матча
 
-Откройте **«Утилиты → Производительность»**. StabiLink проверяет доступные настройки ПК и применяет подходящие изменения для уменьшения фоновой нагрузки.
+Откройте **«Утилиты» → «Производительность»** в PRO. Перед запуском проверьте запас памяти и питания. В «Умном» режиме задайте сценарий для игры. **«Авто»** даёт игре приоритет при нагрузке, **«С записью»** сохраняет фоновую запись Xbox, **«Наблюдать»** собирает статистику без изменения настроек.
+
+После выхода из игры выберите **«К отчёту»**. В «Аналитике» можно сопоставить два матча по нагрузке на процессор, видеокарту и память. На компьютере хранится до 20 отчётов за 30 дней.
 
 | Что можно сделать | Как это работает |
 |---|---|
@@ -428,7 +432,7 @@ Windows 10 или 11 **x64**, права администратора для с�
 
 ### Discord зависает на Checking for updates, Starting или RTC Connecting?
 
-В v4.6.0 сначала проверьте **Phantom** или уже выбранный игровой профиль Phantom. После применения стратегии перезапустите Discord. Если проблема осталась, сравните Phoenix, Phoenix ALT или Phantom Phoenix, затем используйте автоподбор и диагностику. Проверьте отдельно загрузку клиента, вход и голосовой канал. Работа сайта не доказывает исправность звонка. [FAQ →](docs/FAQ.md#discord-youtube)
+В v4.6.1 сначала проверьте **Phantom** или уже выбранный игровой профиль Phantom. После применения стратегии перезапустите Discord. Если проблема осталась, сравните Phoenix, Phoenix ALT или Phantom Phoenix, затем используйте автоподбор и диагностику. Проверьте отдельно загрузку клиента, вход и голосовой канал. Работа сайта не доказывает исправность звонка. [FAQ →](docs/FAQ.md#discord-youtube)
 
 ### YouTube буферизирует или пишет «Нет подключения к интернету»?
 
@@ -456,7 +460,7 @@ Windows 10 или 11 **x64**, права администратора для с�
 | [Karing: Android и iPhone](docs/KARING.md) | Пошаговое подключение со скриншотами |
 | [LingoLink](docs/LINGOLINK.md) | Перевод, титры, чат, локальная память и остаток на месяц |
 | [Приватность и журналы](docs/PRIVACY_AND_LOGS.md) | Сбор отчёта и безопасная передача в поддержку |
-| [История версий](CHANGELOG.md) | v4.6.0 и предыдущие релизы |
+| [История версий](CHANGELOG.md) | v4.6.1 и предыдущие релизы |
 | [Публикация релизов](docs/RELEASE_PROCESS.md) | Процесс поставки и проверки готового пакета |
 
 [**Все Releases**](https://github.com/sany86russ/StabiLink-Desktop/releases) · [**Сообщить об ошибке**](https://github.com/sany86russ/StabiLink-Desktop/issues/new/choose) · [Обсуждения](https://github.com/sany86russ/StabiLink-Desktop/discussions) · [Помочь документации](CONTRIBUTING.md)
@@ -474,7 +478,7 @@ Windows 10 или 11 **x64**, права администратора для с�
 
 **Windows 10/11 x64 · 50 strategies · 11 games · Free Optimizer · LingoLink and SecureLink in PRO**
 
-[**Download Windows ZIP v4.6.0**](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip) · [Release history](CHANGELOG.md#v460) · [Website](https://stabilink.ru) · [Account](https://apps.stabilink.ru) · [Русский](#top)
+[**Download Windows ZIP v4.6.1**](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.1/StabiLink-Desktop-v4.6.1-win-x64.zip) · [Release history](CHANGELOG.md#v461) · [Website](https://stabilink.ru) · [Account](https://apps.stabilink.ru) · [Русский](#top)
 
 [Start here](#install-and-sign-in) · [Game profiles](#supported-game-profiles) · [Compare plans](#free-and-pro) · [Try LingoLink](https://stabilink.ru/#lingolink) · [Get help](#diagnostics-and-support)
 
@@ -482,13 +486,13 @@ StabiLink.Desktop brings connection profiles, secure DNS, selective VPN routing,
 
 This is the official public distribution and documentation repository. **StabiLink application source code is private.** Download the ready-to-run ZIP from Releases. GitHub's automatic “Source code” archives contain this documentation and are not application installers.
 
-### What's new in 4.6.0
+### What's new in 4.6.1
 
-- Lower Optimizer CPU use, a faster catalog, redesigned compact and expanded views, settings search with **Ctrl+K** and a notification bell.
-- Check Discord and YouTube on the current network before switching strategies. Restore the previous option if needed.
-- Find games in the SecureLink library, check moved files, and reconnect to apply the new rules.
-- **[LingoLink for PRO](docs/LINGOLINK.md)** translates selected text (**Alt+Ё**), changing subtitles (**Ctrl+Alt+S**) and chat (**Ctrl+Alt+C**). Copy translated replies into the game yourself. [Try the offline examples](https://stabilink.ru/#lingolink).
-- Screenshots stay on the PC. Online translation sends recognized text and reply drafts to OpenAI. Windows encrypts local translation memory, enabled by default for up to 30 days. You can clear or disable it. The monthly translation allowance is shared across devices on the account. Reusing a local translation does not use this allowance. Online translation also depends on the remaining service budget.
+- **Less overhead for everyone.** Desktop uses less memory in the tray. Traffic Optimizer skips redundant checks during games, calls and video playback.
+- **[SecureLink 2](#modules) · PRO.** Select an executable for VPN routing, even when two apps use the same server. Start Traffic Optimizer first, connect SecureLink, then launch the game.
+- **[LingoLink 2.0](#lingolink) · PRO.** Select an area with **Ctrl+Alt+T** to translate in place. Hold left Shift to see the original. Save a per-game area, reuse familiar commands locally and add names to a glossary. Screenshots stay on the PC. Online translation sends recognized text, reply drafts and optional conversation context to OpenAI. Usage is shared across the account.
+- **[Performance Hub 2.0](#performance) · PRO.** Save a per-game mode, preserve Xbox background recording or observe without changing settings. Compare CPU, GPU and memory use after a match.
+- **Startup preferences.** Save the current set of modes in Settings → Automation. Use **Ctrl+K** to find an action and **Ctrl+D** to pin it.
 
 ### Supported game profiles
 
@@ -524,22 +528,22 @@ Changes are based on reproducible symptoms, timestamps, diagnostics and privacy-
 | Feature | Plan |
 |---|---|
 | All general/game profiles, Game Filter, TurboDNS, Cloudflare WARP, diagnostics and updates | FREE / PRO |
-| SecureLink VPN and selected application/site routing | PRO |
-| Performance Hub and game-session summaries | PRO |
-| LingoLink screen translation, subtitles and chat on Windows | PRO |
+| SecureLink 2 for selected applications and sites | PRO |
+| Performance Hub 2.0 and match reports | PRO |
+| LingoLink 2.0 screen translation, subtitles and chat on Windows | PRO |
 | Personal Sub URL for Android/iPhone clients | PRO |
 
 FREE includes two devices. PRO includes five devices for 99 ₽ or 70 Telegram Stars per account for 30 days. See the [account dashboard](https://apps.stabilink.ru) for current prices and device limits. Each phone should have its own Sub URL slot. Each PC or personal link uses one device slot. Paid extensions add five slots per pack and increase the renewal price. Renewals with paid extensions are billed in rubles. Telegram is optional.
 
 **Optimizer**, **SecureLink VPN** and **Performance Hub** have different purposes. A game strategy adjusts Optimizer traffic rules. SecureLink chooses which traffic uses a VPN. Performance Hub manages supported Windows settings and monitors resource pressure. SecureLink, TurboDNS and WARP run one at a time. Traffic Optimizer can run on its own or alongside any one of them.
 
-SecureLink application rules route IPv4. IPv6 is supported for selected domains and explicit IPv6 subnets when the server supports it. Application rules alone do not capture all IPv6 traffic or provide a kill switch. Local/corporate names and explicit direct exceptions keep their intended route.
+SecureLink 2 routes supported public TCP and UDP flows by application, alongside site and IP rules. Direct exceptions take priority. A selected executable does not guarantee that every connection or every IPv6 destination will use the tunnel. Reconnect after changing rules, then restart the game. Standalone SecureLink is still available without Traffic Optimizer.
 
 ### Install and sign in
 
 FREE needs an account but does not require PRO or a payment card. You can create a free account inside the app using your email. The instructions below include the actual Russian button labels shown by the app.
 
-1. **[Download the ready-to-run Windows ZIP](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip)** and its [SHA-256 file](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.0/StabiLink-Desktop-v4.6.0-win-x64.zip.sha256); compare the checksum before running the app. On the [release page](https://github.com/sany86russ/StabiLink-Desktop/releases/tag/v4.6.0), expand **Assets** and choose **StabiLink-Desktop-v4.6.0-win-x64.zip**. GitHub's **Source code** archives are not installers.
+1. **[Download the ready-to-run Windows ZIP](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.1/StabiLink-Desktop-v4.6.1-win-x64.zip)** and its [SHA-256 file](https://github.com/sany86russ/StabiLink-Desktop/releases/download/v4.6.1/StabiLink-Desktop-v4.6.1-win-x64.zip.sha256); compare the checksum before running the app. On the [release page](https://github.com/sany86russ/StabiLink-Desktop/releases/tag/v4.6.1), expand **Assets** and choose **StabiLink-Desktop-v4.6.1-win-x64.zip**. GitHub's **Source code** archives are not installers.
 2. In File Explorer, right-click the ZIP and choose **Extract All…**. Extract every file to a permanent writable folder, then open that extracted folder.
 3. Run **`StabiLink.Desktop.exe`**. When Windows hides extensions, it appears as **StabiLink.Desktop**, type **Application**. Keep the `bin` and `lists` folders beside it. There is no separate setup program; the .NET runtime is included.
 4. Approve the Windows administrator prompt. Read the terms, select the consent checkbox if you agree and click **«Продолжить» (Continue)**.
@@ -549,14 +553,14 @@ FREE needs an account but does not require PRO or a payment card. You can create
 8. For Discord/YouTube start with the general **Phantom** strategy or **«Автоподбор» (Auto-select)**. Auto-select checks your current connection and asks before switching away from Argon, game profiles or custom strategies. Compare game profiles manually. Check the real video, voice call or game after the connection test.
 
 ```powershell
-Get-FileHash .\StabiLink-Desktop-v4.6.0-win-x64.zip -Algorithm SHA256
+Get-FileHash .\StabiLink-Desktop-v4.6.1-win-x64.zip -Algorithm SHA256
 ```
 
 Compare the result with the release's `.sha256` file. If Windows blocks launch, keep the exact message and contact [support](SUPPORT.md); do not disable antivirus or replace individual runtime files.
 
 ### Updating an existing installation
 
-Prefer the built-in updater to retain settings and sign-in. For a manual update, **fully exit using «Выход» (Exit) in the tray menu beside the Windows clock**; the window's X button only hides it in the tray. Keep a copy of the old folder and logs. Extract the new version to a separate permanent folder, then copy your own `local.json` into it **on the same PC, before the first launch**, replacing the clean template. This file can contain account data: keep it private. Do not copy old EXEs, DLLs or runtime folders, and do not run two copies together. Keep the old folder until the new version is checked; review autostart settings after changing the installation path. [Detailed update guide](docs/INSTALL.md#обновление).
+Version 4.6.1 is the minimum supported release. Use the built-in updater to keep settings and sign-in. For a manual update, **fully exit using «Выход» (Exit) in the tray menu beside the Windows clock**; the window's X button only hides it in the tray. Keep a copy of the old folder and logs. Extract the new version to a separate permanent folder, then copy your own `local.json` into it **on the same PC, before the first launch**, replacing the clean template. This file can contain account data: keep it private. Do not copy old EXEs, DLLs or runtime folders, and do not run two copies together. Keep the old folder until the new version is checked; review autostart settings after changing the installation path. [Detailed update guide](docs/INSTALL.md#обновление).
 
 ### Diagnostics and support
 

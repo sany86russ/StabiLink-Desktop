@@ -117,12 +117,22 @@ Windows 10 или 11 **x64**, права администратора для с�
 | [Performance Hub 2.0](#performance) · режим для каждой игры и отчёт после матча | — | ✓ |
 | [SecureLink 2](#modules) · VPN по правилам игр, приложений и сайтов | — | ✓ |
 | [Karing и Happ](docs/KARING.md) · VPN на Android и iPhone | — | ✓ |
-| **Стоимость** | **Бесплатно** | **99 ₽ или 70 ⭐ за 30 дней** |
+| **Стоимость** | **Бесплатно** | **149 ₽ или 105 ⭐ за 30 дней** |
 
 - **Сетевой трафик.** Оба тарифа без ограничения скорости и объёма со стороны StabiLink. Реальная скорость зависит от сети и выбранного маршрута.
 - **Переводы.** В LingoLink свой [месячный лимит](docs/LINGOLINK.md#limits) на все устройства аккаунта. Повторный показ перевода из памяти компьютера лимит не расходует.
 - **Устройства.** Компьютер и каждая персональная ссылка для телефона занимают по одному месту. Например, два ПК и два телефона займут четыре из пяти мест PRO. Ссылки можно отключать по отдельности.
-- **Расширение PRO.** Пакет из пяти мест стоит 70 ₽. При покупке срок PRO сохраняется, а последующее продление с таким пакетом стоит 169 ₽ за 30 дней. С платными местами доступна оплата в рублях. Бонусные места бесплатны. Оплатить базовый PRO в Telegram можно также через Telegram Stars.
+
+| Срок PRO | Скидка на PRO | За весь срок | Telegram Stars | За 5 доп. мест | Бонус каждому за первую покупку по приглашению |
+|---|---:|---:|---:|---:|---:|
+| 30 дней | — | 149 ₽ | 105 ⭐ | 70 ₽ | 10 дней |
+| 60 дней | 5% | 283,10 ₽ | 200 ⭐ | 140 ₽ | 14 дней |
+| 180 дней | 7% | 831,42 ₽ | 586 ⭐ | 420 ₽ | 21 день |
+| 364 дня | 10% | 1 609,20 ₽ | 1 134 ⭐ | 840 ₽ | 30 дней |
+
+**Продление и места.** Срок добавится к действующему PRO. В 364 дня входят 4 дня в подарок. Пакет из пяти мест стоит 70 ₽ за 30 дней. При докупке оплачивается остаток срока. При продлении стоимость всех платных мест входит в общий счёт в рублях. Например, 60 дней с одним пакетом стоят 423,10 ₽. Бонусные места бесплатны. Stars доступны в Telegram для PRO без платных расширений.
+
+**Бонус за приглашение.** В [разделе «Пригласить друга»](https://apps.stabilink.ru/referrals) скопируйте ссылку или код. Друг принимает приглашение в первые 7 дней после регистрации, до первой покупки. Через 14 дней после оплаты PRO без возврата бонус получит каждый из вас. Покупка мест и продления повторного бонуса не дают.
 
 [Проверить стоимость продления в кабинете →](https://apps.stabilink.ru/subscription) &nbsp; · &nbsp; [Подключить телефон →](docs/KARING.md)
 
@@ -533,7 +543,7 @@ Changes are based on reproducible symptoms, timestamps, diagnostics and privacy-
 | LingoLink 2.0 screen translation, subtitles and chat on Windows | PRO |
 | Personal Sub URL for Android/iPhone clients | PRO |
 
-FREE includes two devices. PRO includes five devices for 99 ₽ or 70 Telegram Stars per account for 30 days. See the [account dashboard](https://apps.stabilink.ru) for current prices and device limits. Each phone should have its own Sub URL slot. Each PC or personal link uses one device slot. Paid extensions add five slots per pack and increase the renewal price. Renewals with paid extensions are billed in rubles. Telegram is optional.
+FREE includes two devices. PRO includes five devices for 149 ₽ or 105 Telegram Stars per account for 30 days. Longer terms cost 283.10 ₽ / 200 Stars for 60 days, 831.42 ₽ / 586 Stars for 180 days or 1,609.20 ₽ / 1,134 Stars for 364 days. See the [account dashboard](https://apps.stabilink.ru) for current prices and device limits. Each phone should have its own Sub URL slot. Each PC or personal link uses one device slot. An extra five slots cost 70 ₽ per 30 days, prorated for the remaining term. Term discounts apply to base PRO only. Renewals with paid extensions are billed in rubles. Telegram is optional.
 
 **Optimizer**, **SecureLink VPN** and **Performance Hub** have different purposes. A game strategy adjusts Optimizer traffic rules. SecureLink chooses which traffic uses a VPN. Performance Hub manages supported Windows settings and monitors resource pressure. SecureLink, TurboDNS and WARP run one at a time. Traffic Optimizer can run on its own or alongside any one of them.
 
